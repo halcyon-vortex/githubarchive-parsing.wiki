@@ -1,0 +1,10 @@
+Welcome to the githubarchive-parsing wiki!
+
+Use parse_gha.py to pull down and insert each new hour from the archive.
+```python
+python parse_gha.py <date>
+```
+Where <date> is of the format YYYY-MM-DD-HH.
+
+
+Use parse_gha_without_wget.py to insert files already on your computer.
